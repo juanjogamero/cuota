@@ -1,1 +1,0 @@
-export{t as AntesDePagar,t as default}from"./AntesDePagar.CTOFL_5I.js";
