@@ -1,1 +1,0 @@
-export{t as QuienCobra,t as default}from"./QuienCobra.9Gv0FHy8.js";
