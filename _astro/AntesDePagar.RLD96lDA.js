@@ -1,1 +1,0 @@
-export{t as AntesDePagar,t as default}from"./AntesDePagar.Cumc2Upy.js";
