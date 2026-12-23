@@ -1,0 +1,1 @@
+var e={pro:4.99,pro_anual:47.9,autonomo:9.99};export{e as t};

@@ -1,0 +1,1 @@
+export{t as AntesDePagar,t as default}from"./AntesDePagar.0da0IMNV.js";
