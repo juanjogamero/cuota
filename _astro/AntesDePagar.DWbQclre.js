@@ -1,0 +1,1 @@
+export{t as AntesDePagar,t as default}from"./AntesDePagar.DO9iXUsi.js";
