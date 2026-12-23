@@ -1,0 +1,1 @@
+export{t as QuienCobra,t as default}from"./QuienCobra.BzTh_WgZ.js";
